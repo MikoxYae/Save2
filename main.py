@@ -1,9 +1,12 @@
+# Copyright (c) 2025 devgagan : https://github.com/devgaganin.  
+# Licensed under the GNU General Public License v3.0.  
+# See LICENSE file in the repository root for full license text.
+
 import asyncio
-from shared_client import start_client, client, app, userbot
+from shared_client import start_client
 import importlib
 import os
 import sys
-from config import STRING
 
 async def load_and_run_plugins():
     await start_client()
@@ -18,23 +21,21 @@ async def load_and_run_plugins():
 
 async def main():
     await load_and_run_plugins()
-    try:
-        while True:
-            await asyncio.sleep(1)
-    except (KeyboardInterrupt, SystemExit):
-        print("\nShutting down gracefully...")
-        # Stop all clients properly
-        await client.disconnect()
-        await app.stop()
-        if STRING:
-            await userbot.stop()
-        print("All clients stopped.")
+    while True:
+        await asyncio.sleep(1)  
 
 if __name__ == "__main__":
+    loop = asyncio.get_event_loop()
+    print("Starting clients ...")
     try:
-        asyncio.run(main())
+        loop.run_until_complete(main())
     except KeyboardInterrupt:
-        print("Interrupted by user")
+        print("Shutting down...")
     except Exception as e:
-        print(f"Error: {e}")
+        print(e)
         sys.exit(1)
+    finally:
+        try:
+            loop.close()
+        except Exception:
+            pass
