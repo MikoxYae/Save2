@@ -19,13 +19,13 @@ YTUB_COOKIES = """
 
 API_ID = os.getenv("API_ID", "27704224")
 API_HASH = os.getenv("API_HASH", "c2e33826d757fe113bc154fcfabc987d")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8118416030:AAEBtMqI_NtKvecQYwhPR2nEOowinPihWNM")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8241756077:AAHNg2-vmt9DZ3mTqqNBWRJSk97lMU6sKWA")
 MONGO_DB = os.getenv("MONGO_DB", "mongodb+srv://Test:aloksingh@cluster0.iomykdc.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
-OWNER_ID = list(map(int, os.getenv("OWNER_ID", "7962603423").split())) # list seperated via space
+OWNER_ID = list(map(int, os.getenv("OWNER_ID", "7970350353").split())) # list seperated via space
 DB_NAME = os.getenv("DB_NAME", "telegram_downloader")
 STRING = os.getenv("STRING", None) # optional
-LOG_GROUP = int(os.getenv("LOG_GROUP", "-1002904293509")) # optional with -100
-FORCE_SUB = int(os.getenv("FORCE_SUB", "-1002904293509")) # optional with -100
+LOG_GROUP = int(os.getenv("LOG_GROUP", "-1002669902570")) # optional with -100
+FORCE_SUB = int(os.getenv("FORCE_SUB", "-1002669902570")) # optional with -100
 MASTER_KEY = os.getenv("MASTER_KEY", "gK8HzLfT9QpViJcYeB5wRa3DmN7P2xUq") # for session encryption
 IV_KEY = os.getenv("IV_KEY", "s7Yx5CpVmE3F") # for decryption
 YT_COOKIES = os.getenv("YT_COOKIES", YTUB_COOKIES)
@@ -34,5 +34,6 @@ FREEMIUM_LIMIT = int(os.getenv("FREEMIUM_LIMIT", "100000"))
 PREMIUM_LIMIT = int(os.getenv("PREMIUM_LIMIT", "5000000"))
 JOIN_LINK = os.getenv("JOIN_LINK", "https://t.me/team_spy_pro") # this link for start command message
 ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "https://t.me/username_of_admin")
+
 
 
